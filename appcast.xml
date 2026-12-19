@@ -3,13 +3,13 @@
   <channel>
     <title>Nachtfahrt</title>
     <item>
-      <title>Nachtfahrt 1.3.1</title>
-      <pubDate>Sat, 19 Dec 2026 06:28:28 +0000</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <title>Nachtfahrt 1.4</title>
+      <pubDate>Sat, 19 Dec 2026 08:19:18 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Lexus LX 700h: новая приборная панель — круглый белый тахометр в центре, цифровая скорость, дуги температуры и топлива, компас, P R N D M и давление в шинах.</p>]]></description>
-      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.3.1-6/Nachtfahrt-1.3.1.dmg" type="application/octet-stream" sparkle:edSignature="lNnKBxQDedL1eojcslPrb7UR84G0e+FxAopqzmK7xSOZyXl6Fv8uocCQ+TyKK3/e5HBqq4LrIEWetJgqSfd9AA==" length="362209132"/>
+      <description><![CDATA[<p>Шины: у каждой машины теперь по три комплекта резины — выбор в строке «Шины» на титульном экране. M3 и M8: летние, полуслики, зимние. GT3 RS: полуслики, летние, зимние. Prado и LX: дорожные H/T, всесезонные A/T, грязевые M/T. Комплекты отличаются рисунком протектора и боковиной, сцеплением на асфальте и грунте, откликом руля и рабочей температурой.</p>]]></description>
+      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.4-7/Nachtfahrt-1.4.dmg" type="application/octet-stream" sparkle:edSignature="SwsbkK4eqpgit/Y7uaz/00LP7cYwYAV/Z/nvaqi4oBeneneylCVf50Lev01m9KcIRQ67qxslm6HOhb7vTswjDQ==" length="366230939"/>
     </item>
   </channel>
 </rss>
