@@ -3,13 +3,13 @@
   <channel>
     <title>Nachtfahrt</title>
     <item>
-      <title>Nachtfahrt 1.4</title>
-      <pubDate>Sat, 19 Dec 2026 08:19:18 +0000</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <title>Nachtfahrt 1.4.1</title>
+      <pubDate>Sat, 19 Dec 2026 10:23:36 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Шины: у каждой машины теперь по три комплекта резины — выбор в строке «Шины» на титульном экране. M3 и M8: летние, полуслики, зимние. GT3 RS: полуслики, летние, зимние. Prado и LX: дорожные H/T, всесезонные A/T, грязевые M/T. Комплекты отличаются рисунком протектора и боковиной, сцеплением на асфальте и грунте, откликом руля и рабочей температурой.</p>]]></description>
-      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.4-7/Nachtfahrt-1.4.dmg" type="application/octet-stream" sparkle:edSignature="SwsbkK4eqpgit/Y7uaz/00LP7cYwYAV/Z/nvaqi4oBeneneylCVf50Lev01m9KcIRQ67qxslm6HOhb7vTswjDQ==" length="366230939"/>
+      <description><![CDATA[<p>Кооператив: у машин других игроков теперь стоят те шины, которые они выбрали (летние, полуслики, зимние, H/T, A/T, M/T). Чтобы выбор было видно с обеих сторон, обновитесь до 1.4.1 оба; с 1.4 игра по-прежнему совместима.</p>]]></description>
+      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.4.1-8/Nachtfahrt-1.4.1.dmg" type="application/octet-stream" sparkle:edSignature="VxyTHPBpJHt15VXYW/3j//pkI25wvpPp70k8PHG84+pptgy7i5Y2MZ5vbyVFdbo4sdPxdImF8CzRUaaOqtEeBw==" length="366197112"/>
     </item>
   </channel>
 </rss>
