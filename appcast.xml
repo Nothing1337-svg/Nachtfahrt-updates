@@ -3,13 +3,13 @@
   <channel>
     <title>Nachtfahrt</title>
     <item>
-      <title>Nachtfahrt 1.3</title>
-      <pubDate>Sat, 19 Dec 2026 06:00:22 +0000</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <title>Nachtfahrt 1.3.1</title>
+      <pubDate>Sat, 19 Dec 2026 06:28:28 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Новая машина: Lexus LX 700h — гибрид 3.4 V6 twin-turbo (457 л.с., 790 Нм), автомат Direct Shift-10AT, постоянный полный привод, своя приборная панель по образцу настоящей и свой звук двигателя.</p>]]></description>
-      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.3-5/Nachtfahrt-1.3.dmg" type="application/octet-stream" sparkle:edSignature="/vSus5sS7KfmsbcxesZNq2sdbiItkiMmy905WcXmjmn2DLiX//DvXYAnGgaH7E88oYrk+M5lhBdgx1cLjUttDQ==" length="362208118"/>
+      <description><![CDATA[<p>Lexus LX 700h: новая приборная панель — круглый белый тахометр в центре, цифровая скорость, дуги температуры и топлива, компас, P R N D M и давление в шинах.</p>]]></description>
+      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.3.1-6/Nachtfahrt-1.3.1.dmg" type="application/octet-stream" sparkle:edSignature="lNnKBxQDedL1eojcslPrb7UR84G0e+FxAopqzmK7xSOZyXl6Fv8uocCQ+TyKK3/e5HBqq4LrIEWetJgqSfd9AA==" length="362209132"/>
     </item>
   </channel>
 </rss>
