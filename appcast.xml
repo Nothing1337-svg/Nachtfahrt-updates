@@ -3,13 +3,13 @@
   <channel>
     <title>Nachtfahrt</title>
     <item>
-      <title>Nachtfahrt 1.5.2</title>
-      <pubDate>Sat, 19 Dec 2026 13:20:17 +0000</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+      <title>Nachtfahrt 1.5.3</title>
+      <pubDate>Sat, 19 Dec 2026 15:40:58 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Mercedes-AMG C63: камера в салоне поднята выше.</p>]]></description>
-      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.5.2-11/Nachtfahrt-1.5.2.dmg" type="application/octet-stream" sparkle:edSignature="ESaEaU7aKQd8p9POqqzCStcgBiuRVpo9fq978nNd7nHVgGWLuxqZDK38QN6stogmP5nBV77OEGB9F+chysIrBA==" length="385437450"/>
+      <description><![CDATA[<p>Оптимизация для MacBook Air: быстрее земля, плитки мира и растительность, ровнее кадр в городе.</p>]]></description>
+      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.5.3-12/Nachtfahrt-1.5.3.dmg" type="application/octet-stream" sparkle:edSignature="0GBKfOWGmQJmSePQCgf310/43piZO0j2vokYLOzu7CmUWtIOwyxsNZVQZENeIO0yuSPY07bJwAegn74xpXkPCw==" length="385454152"/>
     </item>
   </channel>
 </rss>
