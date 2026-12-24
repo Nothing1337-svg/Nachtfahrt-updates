@@ -3,13 +3,13 @@
   <channel>
     <title>Nachtfahrt</title>
     <item>
-      <title>Nachtfahrt 1.6.0</title>
-      <pubDate>Wed, 23 Dec 2026 15:23:52 +0000</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <title>Nachtfahrt 1.6.1</title>
+      <pubDate>Thu, 24 Dec 2026 05:43:39 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Новые машины: Audi RS5 Sportback, BMW M8 Competition, BMW M8 и BMW M850i Gran Coupé, у каждой свои характеристики и звук.<br>Объёмные номера Казахстана и Германии со случайными буквами и цифрами, страна выбирается в меню; заводская подсветка номера.<br>Задние фонари, передняя оптика и поворотники ближе к настоящим машинам.<br>Камеры настроены отдельно под каждую машину, логотипы на рулях.<br>Плавнее картинка и быстрее работа в городе и на автобане.</p>]]></description>
-      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.6.0-13/Nachtfahrt-1.6.0.dmg" type="application/octet-stream" sparkle:edSignature="4O9cG1FcyLM7CGCeXUyHJ143g8FhNcxUcTEhxBcNYXrB3olb51hIHGzcvcSJZ8D1LFoDugyTKl1sWYk6GyOGCA==" length="355994859"/>
+      <description><![CDATA[<p>Новые машины Mercedes: G 550, три G 63 AMG (2015, 2020 и 2025), SL 63 с открытой и закрытой крышей, CLK 55 AMG, C 63 S Coupé и Prior Design PD65CC. У каждой свой характер и звук.<br>Дороги в городе: ровнее ширина полос, стыки с мостами и разделители из брусчатки, трамвайные пути больше не обрываются на пустом месте.<br>Поддержка DualSense: упругие курки газа и тормоза, отдача. На других геймпадах работает вибрация.<br>Тормозные диски раскаляются при резком торможении, у каждой резины свой звук.<br>Исправлено: окно YouTube Music больше не появляется поверх игры после Cmd+Tab, экраны BMW M8 и M850i не обрезаются.</p>]]></description>
+      <enclosure url="https://github.com/Nothing1337-svg/Nachtfahrt-updates/releases/download/v1.6.1-14/Nachtfahrt-1.6.1.dmg" type="application/octet-stream" sparkle:edSignature="dBPetwd20binYTOUmJxdcJK9ftemNVARh0QvNMZ/q0vpm+zy1riaqbJoWNYFQeSRqcnBWu9NMsytju+FlN2XAw==" length="427716704"/>
     </item>
   </channel>
 </rss>
